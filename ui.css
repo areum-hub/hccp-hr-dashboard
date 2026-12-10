@@ -466,7 +466,13 @@ h3{font-size:1.08rem!important}
   font-size: 14px;
   font-size: clamp(11px, calc(2.2cqw - 7px), 14px);
   flex-wrap: nowrap;
-  line-height: 1.5;
+  align-items: center;
+  line-height: 1;
+}
+/* Give the mark and both labels the same vertical center and 30px line box. */
+.st-key-app_header .app-topbar > :is(.app-topbar-mark, strong, .topbar-divider, .topbar-page) {
+  align-self: center;
+  margin-block: 0;
 }
 .st-key-app_header .app-topbar-mark {
   box-sizing: border-box;
@@ -481,6 +487,10 @@ h3{font-size:1.08rem!important}
 }
 .st-key-app_header .app-topbar strong,
 .st-key-app_header .topbar-page {
+  display: inline-flex;
+  align-items: center;
+  height: 30px;
+  line-height: 1;
   min-width: 0;
   overflow: hidden;
   text-overflow: ellipsis;
